@@ -1,0 +1,69 @@
+body{
+    height: 100%;
+    width: 100%;
+}
+
+
+.A{
+    position: relative;
+}
+
+.A::after{
+    content: "";
+    width: 0;
+    height: 0;
+    position: absolute;
+    transition: 1s;
+    top: 100%;
+}
+
+.A:hover::after{
+    background-color: lightgray;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+
+.B{
+    position: relative;
+}
+
+.B::after{
+    content: "";
+    width: 0;
+    height: 0;
+    position: absolute;
+    transition: 1s;
+    top: 100%;
+}
+
+.B:hover::after{
+    background-color: lightgray;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.C{
+    position: relative;
+}
+
+.C::after{
+    content: "";
+    width: 0;
+    height: 0;
+    position: absolute;
+    transition: 1s;
+    top: 100%;
+}
+
+.C:hover::after{
+    background-color: lightgray;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
