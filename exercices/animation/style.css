@@ -1,0 +1,31 @@
+@keyframes turn-right {
+    from {
+        transform: rotate(0deg)
+    }
+    to{
+        transform: rotate(360deg)
+    }
+}
+@keyframes turn-left {
+    from {
+        transform: rotate(0deg)
+    }
+    to{
+        transform: rotate(-360deg)
+    }
+}
+
+.gros{
+    animation: turn-right 15s linear infinite;
+    transform-origin: center;
+}
+
+.moyen{
+    animation: turn-left 15s linear infinite;
+    transform-origin: center;
+}
+
+.petit{
+    animation: turn-right 15s linear infinite;
+    transform-origin: center;
+}
