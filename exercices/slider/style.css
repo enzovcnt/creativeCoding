@@ -1,0 +1,9 @@
+.swiper{
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide-active{
+    background: black!important;
+    border-radius: 50%;
+}
