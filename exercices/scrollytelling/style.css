@@ -1,0 +1,11 @@
+.main{
+    background-color: #dd2222;
+}
+.chemin{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    height: 16px;
+    background-color: blue;
+    z-index: 1000;
+}
